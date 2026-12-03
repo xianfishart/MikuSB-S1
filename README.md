@@ -84,12 +84,11 @@ netsh interface ipv4 add address name="Loopback Pseudo-Interface 1" address=10.1
 
 ### 5. 启动
 
-双击 `S1\一键启动.cmd`，它做三件事：
+双击 `S1\一键启动.cmd`，它做两件事：
 
-1. 若存在 `MikuGameServer.dll.new`，先换入成正式 DLL —— 所以升级只要把新 DLL 放成 `.new`，运行中不用手动覆盖；
-2. 后台静默拉起看门狗 `GongJu\守护看门.ps1`，由它保活 `守护.ps1`；
-3. 前台启动服务端。
-
+1. 后台静默拉起看门狗 `GongJu\守护看门.ps1`，由它保活 `守护.ps1`；
+2. 前台启动服务端。
+ 
 看到「启动完成!」、21500 端口在监听即成功。然后在窗口里输入 `game` 回车拉起客户端 —— **不要直接双击 `Game.exe`**，客户端要由服务端拉起。
 
 关掉窗口 = 停服务端；服务端消失 8 秒没回来，看门狗会自己退出，不会留在后台。
@@ -104,10 +103,6 @@ netsh interface ipv4 add address name="Loopback Pseudo-Interface 1" address=10.1
 
 1. 双击根目录 `离线开关.cmd`，管理员权限点「是」；
 2. 它把三个域名写进 hosts 指向 `127.0.0.1`，并把 `Config\OfflineMode.json` 的 `enabled` 置为 `true`：
-   - `snowbreak-na-serverlist.amazingseasuncdn.com`
-   - `snowbreak-ea-serverlist.amazingseasuncdn.com`
-   - `snowbreak-sea-serverlist.amazingseasuncdn.com`
-
    三个都要写 —— 客户端按区域请求，只写 EA 会漏掉默认的 NA；
 3. 重开 `一键启动.cmd`。服务端会在本机起 443/80 假 serverlist，断网也能取到列表、正常登录。
 
@@ -118,8 +113,7 @@ netsh interface ipv4 add address name="Loopback Pseudo-Interface 1" address=10.1
 `http://127.0.0.1:21400/?token=你的口令`
 
 - **换登录背景**：「活动复刻」页每张版本卡下面有「登录背景 N 号」按钮，点一下即切换。背景只在客户端启动时读一次，改完要关游戏重进。
-- **后勤发放**：按小队发放，分专属套 / 通用套 / 老四星套 / 三星套四段；「清除已强化后勤」只删装备等级 > 1 的后勤，1 级白卡、已装备、已锁定的一律保留。
-- 图鉴全解锁、道具 / 角色 / 武器发放等，按页面提示操作即可。
+
 
 ### 8. 端口
 
