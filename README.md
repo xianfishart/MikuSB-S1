@@ -123,7 +123,7 @@ netsh interface ipv4 add address name="Loopback Pseudo-Interface 1" address=10.1
 | 21500 | HTTP |
 | 21400 | 管理面板 |
 | 18888 | 本地代理 |
-| 443 / 80 | 仅离线模式（假 serverlist，TLS） |
+| 443 / 80 | 仅离线模式 |
 
 被别的程序占用会启动失败，先查：`netstat -ano | findstr ":21000 :21500 :21400 :18888"`。非必要别改端口，客户端是按 21000 写死的。
 
