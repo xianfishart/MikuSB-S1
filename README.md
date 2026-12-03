@@ -146,7 +146,7 @@ netsh interface ipv4 add address name="Loopback Pseudo-Interface 1" address=10.1
 - 备份存档只需拷 `Config\Database\` 整个目录。换机器或换目录后大概率要重新登录一次，属正常现象。
 - 换显卡 / 分辨率后画面设置不对：删 `Client_User_Data\Saved\Config\WindowsNoEditor\GameUserSettings.ini`，会重建默认值。
 - 轻量包不含 `MailContent`：邮件正文照常收发，只是内嵌图片是空白。
-- 别删 `Patch\` 和 `GongJu\bp\`：前者是登录地址重定向，后者是运行时 Lua 补丁（武器改造等阶、精神拟境 boss 词条、测评次数 999、后勤重修保号等），删了对应功能就没了。这层补丁不进存档、不改客户端文件。
+- 别删 `Patch\` 和 `GongJu\bp\`：前者是登录地址重定向，后者是运行时 Lua 补丁（武器改造等阶、精神拟境 boss 等），删了对应功能就没了。这层补丁不进存档、不改客户端文件。
 - 从老包升级：中文名「工具」目录不会被自动删掉，装完可以整个删；程序两个名字都认、`GongJu` 优先。
 
 ---
